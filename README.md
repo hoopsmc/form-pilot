@@ -36,7 +36,7 @@ filling an answer in the ordinary way did not take. It can also be started direc
 
 ## Install on a computer (about a minute)
 
-1. Download `form-pilot.zip` from the [latest release](https://github.com/klimPaskov/form-pilot/releases/latest)
+1. Download `form-pilot.zip` from the [latest release](https://github.com/hoops-mccann-dev/form-pilot/releases/latest)
    and unzip it to a folder you will keep (Chrome runs the extension from that folder).
 2. Open `chrome://extensions` and switch on **Developer mode** (top right).
 3. Click **Load unpacked** and pick the unzipped folder.
@@ -118,7 +118,7 @@ popup, or Extension options in `chrome://extensions`.
 
 Chrome for Android cannot run extensions, so there is a separate helper app.
 
-1. Download `form-pilot-helper.apk` from the [latest release](https://github.com/klimPaskov/form-pilot/releases/latest)
+1. Download `form-pilot-helper.apk` from the [latest release](https://github.com/hoops-mccann-dev/form-pilot/releases/latest)
    and install it (allow installs from your browser or file manager when asked).
 2. Open **Form Pilot**, choose your AI service and paste its API key.
 3. Tap **Turn on in Accessibility settings**, find **Form Pilot** and switch it on. If the switch is
