@@ -2,10 +2,9 @@
 
 ## Before you start
 
-- **Your Anthropic account needs credit.** During this development cycle every API call was rejected
-  with "Your credit balance is too low". Form Pilot now says so in plain words ("Your Anthropic
-  account is out of credit"), but nothing will work until credit is added at
-  [console.anthropic.com](https://console.anthropic.com/) (Plans & Billing).
+- The default browser lab uses a scripted planner and needs no API credit.
+  For live calls check the selected provider and billing first. In the recorded Anthropic
+  test run the account was out of credit. This was a result for that run only.
 - Desktop: replace the extension folder with the new `form-pilot.zip` and reload it in
   `chrome://extensions`. The popup now starts with **Run mode** (Manual / Auto Fill / Auto Fill &
   Submit) and Start, Pause, Stop. Alt+Shift+Q starts the chosen mode (in Manual it is the general
